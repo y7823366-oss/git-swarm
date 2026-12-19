@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated artifacts (regenerate by running the lessons)
+06-llm-in-practice/data/
+03-scientific-stack/output/
+03-scientific-stack/pandas/data/
+03-scientific-stack/numpy/data/
+*.png
+*.pt
+*.ckpt
+demo_pkg_tmp/
+demo_counter.txt

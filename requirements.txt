@@ -1,0 +1,14 @@
+# git-swarm course dependencies
+# Modules 01-02: none (stdlib only)
+# Module 03:
+numpy
+pandas
+matplotlib
+scikit-learn
+# Modules 04-06:
+torch
+# Module 02 (testing lessons):
+pytest
+# Module 06 (optional extras for transformers-based fine-tuning):
+# transformers
+# datasets
